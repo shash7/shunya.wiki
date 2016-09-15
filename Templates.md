@@ -1,0 +1,1 @@
+Templates is the basic building block of any page. Templates are followed by a blueprint which has 
